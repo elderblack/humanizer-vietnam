@@ -10,8 +10,6 @@ Humanizer tiếng Việt là một agent skill giúp văn bản tiếng Việt d
 **Sau:**
 > Bản nháp chung ra mắt hôm nay. Giờ hai người có thể sửa cùng một tài liệu và thấy thay đổi của nhau ngay khi gõ. Bình luận dính vào đúng câu nó nhắc tới, kể cả khi đoạn văn xung quanh đã đổi. Tính năng miễn phí cho mọi gói.
 
-Skill này sửa văn cho người đọc. Nó không nhằm qua mặt công cụ phát hiện AI, và các công cụ đó vẫn có thể bắt được kết quả.
-
 ## Năm dấu hiệu mạnh nhất
 
 Gặp một trong năm dấu hiệu này là skill sửa ngay:
