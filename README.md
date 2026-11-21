@@ -63,10 +63,6 @@ npx skills add elderblack/humanizer-vietnam --global --agent '*'
 
 Lệnh này cài cho mọi agent mà Skills CLI hỗ trợ, gồm Gemini CLI, GitHub Copilot và Windsurf. Bỏ `--global` để chỉ cài cho dự án hiện tại. Với agent mà Skills CLI chưa biết, chép `SKILL.md` vào thư mục skill của agent đó.
 
-### Dùng chung với Humanizer bản gốc
-
-Hai skill có tên khác nhau (`humanizer` và `humanizer-vietnam`) nên cài cùng lúc được. Văn tiếng Việt thì gọi `/humanizer-vietnam`, văn tiếng Anh thì gọi `/humanizer`.
-
 ## Cách dùng
 
 Gọi trực tiếp:
